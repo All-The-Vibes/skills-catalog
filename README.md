@@ -138,6 +138,7 @@ Located in `.claude/skills/research/`:
 | Skill | Purpose |
 |-------|---------|
 | **technical-research** | Systematic technical investigation and analysis |
+| **hermes-tweet** | X/Twitter research and approval-gated publishing with Hermes Agent |
 
 **Not sure which skills you need?** See [SKILL_SELECTOR.md](SKILL_SELECTOR.md) for guidance.
 
@@ -228,6 +229,7 @@ skills-catalog/
         ├── documentation/              # Writing & docs
         │   └── technical-writing/
         └── research/                   # Investigation & analysis
+            ├── hermes-tweet/
             └── technical-research/
 ```
 
