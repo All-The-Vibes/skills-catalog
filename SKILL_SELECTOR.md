@@ -24,7 +24,7 @@ This guide helps you decide which skills to install from the catalog based on yo
 - **Engineers:** + `refactoring`, `tdd`
 - **DevOps:** + `ci-cd`
 - **Documentation Writers:** + `technical-writing`
-- **Researchers:** + `technical-research`
+- **Researchers:** + `technical-research`, `x-public-data-workflows` when X data is in scope
 
 ---
 
@@ -141,6 +141,7 @@ Follow this decision tree to select skills:
 | `creating-skills` | core | Create research-specific skills |
 | `session-continuation` | core | Maintain context |
 | `technical-research` | research | Systematic research methodology |
+| `x-public-data-workflows` | research | Authorized public X data workflows |
 
 **Optional additions:**
 
@@ -327,12 +328,10 @@ Follow this decision tree to select skills:
 
 | Skill | When to Use |
 |-------|-------------|
+| `evaluation` | Compare and evaluate alternatives |
+| `proof-of-concept` | Build and test focused POCs |
 | `technical-research` | Systematic technical research |
-
-**Planned:**
-
-- `evaluation` — Compare and evaluate alternatives
-- `proof-of-concept` — Build and test POCs
+| `x-public-data-workflows` | Public X data collection, monitoring, and analysis |
 
 ---
 
