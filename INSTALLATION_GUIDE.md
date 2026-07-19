@@ -200,7 +200,8 @@ curl -fsSL "$BASE_URL/AGENTS.md" -o AGENTS.md
 - **engineering/** — Software development (refactoring, tdd)
 - **devops/** — Infrastructure and deployment (ci-cd)
 - **documentation/** — Writing and documentation (technical-writing)
-- **research/** — Investigation and analysis (technical-research)
+- **research/** - Investigation and analysis
+  (`evaluation`, `proof-of-concept`, `technical-research`, `x-public-data-workflows`)
 
 See [SKILL_SELECTOR.md](SKILL_SELECTOR.md) for help choosing which skills you need.
 

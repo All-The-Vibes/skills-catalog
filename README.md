@@ -137,7 +137,10 @@ Located in `.claude/skills/research/`:
 
 | Skill | Purpose |
 |-------|---------|
+| **evaluation** | Compare tools, technologies, and approaches systematically |
+| **proof-of-concept** | Build focused experiments that test technical feasibility |
 | **technical-research** | Systematic technical investigation and analysis |
+| **x-public-data-workflows** | Public X data research, monitoring, and extraction workflows |
 
 **Not sure which skills you need?** See [SKILL_SELECTOR.md](SKILL_SELECTOR.md) for guidance.
 
@@ -228,7 +231,10 @@ skills-catalog/
         ├── documentation/              # Writing & docs
         │   └── technical-writing/
         └── research/                   # Investigation & analysis
-            └── technical-research/
+            ├── evaluation/
+            ├── proof-of-concept/
+            ├── technical-research/
+            └── x-public-data-workflows/
 ```
 
 ---
