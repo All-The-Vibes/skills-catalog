@@ -138,6 +138,7 @@ Located in `.claude/skills/research/`:
 | Skill | Purpose |
 |-------|---------|
 | **technical-research** | Systematic technical investigation and analysis |
+| **medical-qa-research** | Evidence-based clinical Q&A and citations via Health Vietnam Remote MCP |
 
 **Not sure which skills you need?** See [SKILL_SELECTOR.md](SKILL_SELECTOR.md) for guidance.
 
